@@ -3,7 +3,7 @@
  *   global configuration, setup and settings
  *
  *   (c) 2012-2025 by Markus Reschke
- *   based on code from Markus Frejek and Karl-Heinz Kübbeler
+ *   based on code from Markus Frejek and Karl-Heinz Kï¿½bbeler
  *
  * ************************************************************************ */
 
@@ -80,7 +80,7 @@
  *    reference
  */
 
-//#define HW_REF25
+#define HW_REF25
 
 
 /*
@@ -89,7 +89,7 @@
  *  - or use >= 5.5 digit DMM to measure the voltage
  */
 
-#define UREF_25           2495
+#define UREF_25           2499
 
 
 /*
@@ -114,7 +114,7 @@
  *  - uncomment to enable
  */
 
-//#define HW_ZENER
+#define HW_ZENER
 
 
 /*
@@ -126,8 +126,8 @@
  */
 
 //#define ZENER_DIVIDER_CUSTOM
-#define ZENER_R1         180000
-#define ZENER_R2         20000
+#define ZENER_R1         100000
+#define ZENER_R2         10000
 
 
 /*
@@ -137,7 +137,7 @@
  *  - uncomment to enable
  */
 
-//#define ZENER_UNSWITCHED
+#define ZENER_UNSWITCHED
 
 
 /*
@@ -152,7 +152,7 @@
 
 //#define ZENER_SWITCHED
 //#define ZENER_BOOST_HIGH                /* high active */
-#define ZENER_BOOST_LOW                 /* low active */
+//#define ZENER_BOOST_LOW                 /* low active */
 
 
 /*
@@ -164,9 +164,9 @@
  *    voltage should be lower than the boost converter's output voltage.
  */
 
-//#define HW_PROBE_ZENER
-#define ZENER_VOLTAGE_MIN     1000      /* min. voltage in mV */
-#define ZENER_VOLTAGE_MAX     30000     /* max. voltage in mV */
+#define HW_PROBE_ZENER
+#define ZENER_VOLTAGE_MIN     500      /* min. voltage in mV */
+#define ZENER_VOLTAGE_MAX     25500     /* max. voltage in mV */
 
 
 /*
@@ -204,7 +204,7 @@
  */
 
 //#define HW_FREQ_COUNTER_EXT
-#define FREQ_COUNTER_PRESCALER     16   /* 16:1 */
+//#define FREQ_COUNTER_PRESCALER     16   /* 16:1 */
 //#define FREQ_COUNTER_PRESCALER     32   /* 32:1 */
 
 
@@ -217,7 +217,7 @@
  */
 
 //#define HW_RING_TESTER
-#define RING_TESTER_PIN                 /* dedicated pin */
+//#define RING_TESTER_PIN                 /* dedicated pin */
 //#define RING_TESTER_PROBES              /* probes */
 
 
@@ -255,7 +255,7 @@
  *  - for a confirmation beep enable SW_IR_RX_BEEP
  */
 
-//#define HW_IR_RECEIVER
+#define HW_IR_RECEIVER
 
 
 /*
@@ -315,8 +315,8 @@
  */
 
 //#define HW_LOGIC_PROBE
-#define LOGIC_PROBE_R1        10000
-#define LOGIC_PROBE_R2        3300
+//#define LOGIC_PROBE_R1        10000
+//#define LOGIC_PROBE_R2        3300
 
 
 /*
@@ -329,7 +329,7 @@
  */
 
 //#define HW_BUZZER
-#define BUZZER_ACTIVE                   /* active buzzer */
+//#define BUZZER_ACTIVE                   /* active buzzer */
 //#define BUZZER_PASSIVE                  /* passive buzzer */
 
 
@@ -369,7 +369,7 @@
  */
 
 //#define HW_BH1750
-#define BH1750_I2C_ADDR       0x23      /* I2C address 0x23 (ADDR low) */
+//#define BH1750_I2C_ADDR       0x23      /* I2C address 0x23 (ADDR low) */
 //#define BH1750_I2C_ADDR      0x5c       /* I2C address 0x5c (ADDR high) */
 
 
@@ -387,11 +387,11 @@
  */
 
 //#define HW_INA226
-#define INA226_I2C_ADDR            0x40      /* 0x40: A0=Gnd, A1=Gnd */
-#define INA226_R_SHUNT             100       /* current shunt in mOhms */
+//#define INA226_I2C_ADDR            0x40      /* 0x40: A0=Gnd, A1=Gnd */
+//#define INA226_R_SHUNT             100       /* current shunt in mOhms */
 //#define INA226_SHUNT_ZERO_THRESHOLD     3    /* zero threshold (ADC raw value) */
 //#define INA226_MINUS_SHUNT                   /* subtract voltage across current shunt */
-#define INA226_SAMPLES             1         /* number of samples for averaging */
+//#define INA226_SAMPLES             1         /* number of samples for averaging */
 //#define INA226_POWER_ALARM         1000      /* power alarm threshold (in mW) */
 
 
@@ -405,7 +405,7 @@
  *  - comment out to disable
  */
 
-#define SW_SELFTEST
+//#define SW_SELFTEST
 
 
 /*
@@ -489,7 +489,7 @@
  *  - uncomment to enable
  */
 
-#define SW_IR_RECEIVER
+//#define SW_IR_RECEIVER
 
 
 /*
@@ -498,7 +498,7 @@
  *  - select one
  */
 
-#define SW_IR_RX_PINOUT_G_V_D      /* 1-Gnd 2-Vcc 3-Data (default) */
+//#define SW_IR_RX_PINOUT_G_V_D      /* 1-Gnd 2-Vcc 3-Data (default) */
 //#define SW_IR_RX_PINOUT_D_G_V      /* 1-Data 2-Gnd 3-Vcc */
 //#define SW_IR_RX_PINOUT_D_V_G      /* 1-Data 2-Vcc 3-Gnd */
 
@@ -567,7 +567,7 @@
  *  - uncomment to enable
  */
 
-#define SW_OPTO_COUPLER
+//#define SW_OPTO_COUPLER
 
 
 /*
@@ -575,7 +575,7 @@
  *  - uncomment to enable
  */
 
-#define SW_UJT
+//#define SW_UJT
 
 
 /*
@@ -608,14 +608,14 @@
 
 /*
  *  DS18S20 - OneWire temperature sensor
- *  - DS18S20_HIGHRES: enable high resolution (0.01°C)
- *    normal resolution is 0.5°C
+ *  - DS18S20_HIGHRES: enable high resolution (0.01ï¿½C)
+ *    normal resolution is 0.5ï¿½C
  *  - uncomment to enable
  *  - also enable ONEWIRE_PROBES or ONEWIRE_IO_PIN (see section 'Busses')
  */
 
 //#define SW_DS18S20
-//#define DS18S20_HIGHRES       /* high resolution (0.01°C) */
+//#define DS18S20_HIGHRES       /* high resolution (0.01ï¿½C) */
 
 
 /*
@@ -715,9 +715,9 @@
  */
 
 //#define SW_R_E24_5_T          /* E24 5% tolerance, text */
-//#define SW_R_E24_5_CC         /* E24 5% tolerance, color-code */
+#define SW_R_E24_5_CC         /* E24 5% tolerance, color-code */
 //#define SW_R_E24_1_T          /* E24 1% tolerance, text */
-//#define SW_R_E24_1_CC         /* E24 1% tolerance, color-code */
+#define SW_R_E24_1_CC         /* E24 1% tolerance, color-code */
 //#define SW_R_E96_T            /* E96 1% tolerance, text */
 //#define SW_R_E96_CC           /* E96 1% tolerance, color-code */
 //#define SW_R_E96_EIA96        /* E96 1% tolerance, EIA-96 code */
@@ -774,7 +774,7 @@
  *  - uncomment to enable
  */
 
-//#define SW_PHOTODIODE
+#define SW_PHOTODIODE
 
 
 /*
@@ -874,13 +874,13 @@
  *  - choose one language
  */
 
-#define UI_ENGLISH
+//#define UI_ENGLISH
 //#define UI_BRAZILIAN
 //#define UI_CZECH
 //#define UI_CZECH_2
 //#define UI_DANISH
 //#define UI_FRENCH
-//#define UI_GERMAN
+#define UI_GERMAN
 //#define UI_ITALIAN
 //#define UI_POLISH
 //#define UI_POLISH_2
@@ -895,7 +895,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_COMMA
+#define UI_COMMA
 
 
 /*
@@ -914,7 +914,7 @@
  *  - uncomment to enable.
  */
 
-//#define UI_PREFIX
+#define UI_PREFIX
 
 
 /*
@@ -931,7 +931,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_AUTOHOLD
+#define UI_AUTOHOLD
 
 
 /*
@@ -1042,7 +1042,7 @@
  *  - uncomment to enable, also adjust timeout (in s)
  */
 
-//#define POWER_OFF_TIMEOUT     60
+#define POWER_OFF_TIMEOUT     60
 
 
 /*
@@ -1061,7 +1061,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_PINOUT_ALT
+#define UI_PINOUT_ALT
 
 
 /*
@@ -1070,7 +1070,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_QUESTION_MARK
+#define UI_QUESTION_MARK
 
 
 /*
@@ -1079,7 +1079,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_ZENER_DIODE
+#define UI_ZENER_DIODE
 
 
 /*
@@ -1106,7 +1106,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_NO_TEXTPINOUT
+#define UI_NO_TEXTPINOUT
 
 
 /*
@@ -1114,7 +1114,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_NO_BODYDIODE_TEXTPINOUT
+#define UI_NO_BODYDIODE_TEXTPINOUT
 
 
 /*
@@ -1125,12 +1125,13 @@
  *  - uncomment to enable
  */
 
-//#define UI_BATTERY
+#define UI_BATTERY
 
 
 /*
  *  battery status: display in last line after showing probing result
  *  - uncomment to enable
+ *  - ~70 bytes
  */
 
 //#define UI_BATTERY_LASTLINE
@@ -1162,6 +1163,7 @@
  *  - requires color graphics display
  *  - edit colors.h to select prefered color (COLOR_TITLE)
  *  - uncomment to enable
+ *  - 150 bytes
  */
 
 //#define UI_COLORED_TITLES
@@ -1239,7 +1241,7 @@
 /*
  *  Round some values if appropriate.
  *  - for
- *    - DS18B20 (0.1 °C/F)
+ *    - DS18B20 (0.1 ï¿½C/F)
  *  - uncomment to enable
  */
 
@@ -1252,7 +1254,7 @@
  *  - uncomment to enable
  */
 
-//#define UI_CENTER_ALIGN
+#define UI_CENTER_ALIGN
 
 
 /*
@@ -1322,8 +1324,8 @@
  */
 
 //#define BAT_NONE
-//#define BAT_DIRECT
-#define BAT_DIVIDER
+#define BAT_DIRECT
+//#define BAT_DIVIDER
 
 
 /*
@@ -1346,8 +1348,8 @@
  *  - standard values are: R1=10k, R2=3.3k
  */
 
-#define BAT_R1           10000
-#define BAT_R2           3300
+//#define BAT_R1           10000
+//#define BAT_R2           3300
 
 
 /*
@@ -1358,7 +1360,7 @@
  *  - Schottky diode about 200mV / PNP BJT about 100mV.
  */  
 
-#define BAT_OFFSET       290
+#define BAT_OFFSET       0
 
 
 /*
@@ -1367,7 +1369,7 @@
  *  - Voltage drop BAT_OFFSET is considered in calculation.
  */
 
-#define BAT_WEAK         7400
+#define BAT_WEAK         3600
 
 
 /*
@@ -1376,7 +1378,7 @@
  *  - Voltage drop BAT_OFFSET is considered in calculation.
  */
 
-#define BAT_LOW          6400 
+#define BAT_LOW          3400 
 
 
 /*
@@ -1476,7 +1478,7 @@
  *  - uncomment to enable
  */
 
-//#define CAP_MULTIOFFSET
+#define CAP_MULTIOFFSET
 
 
 /*
@@ -1491,9 +1493,9 @@
  *  Correction factors for capacitors (in 0.1%)
  *  - positive factor increases capacitance value
  *    negative factor decreases capacitance value
- *  - CAP_FACTOR_SMALL for caps < 4.7µF
- *  - CAP_FACTOR_MID for caps 4.7 - 47µF
- *  - CAP_FACTOR_LARGE for caps > 47µF
+ *  - CAP_FACTOR_SMALL for caps < 4.7ï¿½F
+ *  - CAP_FACTOR_MID for caps 4.7 - 47ï¿½F
+ *  - CAP_FACTOR_LARGE for caps > 47ï¿½F
  */
 
 #define CAP_FACTOR_SMALL      0      /* no correction */ 
@@ -1617,7 +1619,7 @@
 
 //#define I2C_BITBANG                /* bit-bang I2C */
 //#define I2C_HARDWARE               /* MCU's hardware TWI */
-#define I2C_STANDARD_MODE          /* 100kHz bus speed */
+//#define I2C_STANDARD_MODE          /* 100kHz bus speed */
 //#define I2C_FAST_MODE              /* 400kHz bus speed */
 //#define I2C_RW                     /* enable I2C read support */
 

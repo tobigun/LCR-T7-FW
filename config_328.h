@@ -3,7 +3,7 @@
  *   ATmega 328 specific global configuration, setup and settings
  *
  *   (c) 2012-2024 by Markus Reschke
- *   based on code from Markus Frejek and Karl-Heinz Kübbeler
+ *   based on code from Markus Frejek and Karl-Heinz Kï¿½bbeler
  *
  * ************************************************************************ */
 
@@ -129,7 +129,7 @@
 #define LCD_OFFSET_X      32            /* x offset of 32 dots (160-128) */
 //#define LCD_FLIP_X                      /* enable horizontal flip */
 #define LCD_FLIP_Y                      /* enable vertical flip */
-#define LCD_ROTATE                      /* switch X and Y (rotate by 90°) */
+#define LCD_ROTATE                      /* switch X and Y (rotate by 90ï¿½) */
 #define LCD_BGR                         /* reverse red and blue color channels */
 //#define LCD_LATE_ON                     /* turn on LCD after clearing it */
 /* font and symbols: horizonally aligned & flipped */
@@ -182,7 +182,7 @@
 #define LCD_DOTS_Y       240            /* number of vertical dots */
 //#define LCD_FLIP_X                      /* enable horizontal flip */
 //#define LCD_FLIP_Y                      /* enable vertical flip */
-//#define LCD_ROTATE                      /* switch X and Y (rotate by 90°) */
+//#define LCD_ROTATE                      /* switch X and Y (rotate by 90ï¿½) */
 //#define LCD_BGR                         /* reverse red and blue color channels */
 //#define LCD_EXT_CMD_OFF                 /* extended commands disabled */
 /* font and symbols: horizontally aligned & flipped */
@@ -206,7 +206,7 @@
 /*
  *  PCD8544
  *  - SPI interface using bit-bang SPI
- *  - for a 180° rotated display (LCD_ROT180)
+ *  - for a 180ï¿½ rotated display (LCD_ROT180)
  *    - comment out "_VF" font and "_VFP" symbols
  *    - uncomment "_V_F" font and "_VP_F" symbols
  */
@@ -233,7 +233,7 @@
 #define SYMBOLS_24X24_VFP               /* 24x24 symbols */
 //#define SYMBOLS_24X24_ALT1_VFP          /* 24x24 alternative symbols #1 */
 //#define SYMBOLS_24X24_ALT2_VFP          /* 24x24 alternative symbols #2 */
-//#define LCD_ROT180                      /* rotate output by 180° (not supported yet) */
+//#define LCD_ROT180                      /* rotate output by 180ï¿½ (not supported yet) */
 /* font and symbols: vertically aligned, bank-wise grouping, hor. flipped */
 //#define FONT_6X8_V_F                    /* 6x8 font */
 //#define FONT_6X8_ISO8859_2_V_F          /* 6x8 Central Euopean font */
@@ -626,7 +626,7 @@
  *  - uses LCD_CS to support rotary encoder in parallel at PD2/3
  */
 
-//#if 0
+#if 0
 #define LCD_ST7565R                     /* display controller ST7565R */
 #define LCD_GRAPHIC                     /* graphic display */
 #define LCD_SPI                         /* SPI interface */
@@ -669,7 +669,7 @@
 #define SPI_DDR          LCD_DDR        /* SPI port data direction register */
 #define SPI_SCK          LCD_SCL        /* port pin used for SCK */
 #define SPI_MOSI         LCD_SI         /* port pin used for MOSI */
-//#endif
+#endif
 
 
 
@@ -678,7 +678,7 @@
  *  - 4 wire SPI interface using bit-bang SPI
  */
 
-#if 0
+#if 1
 #define LCD_ST7735                      /* display controller ST7735 */
 #define LCD_GRAPHIC                     /* graphic display */
 #define LCD_COLOR                       /* color display */
@@ -686,21 +686,21 @@
 /* control and data lines */
 #define LCD_PORT         PORTD          /* port data register */
 #define LCD_DDR          DDRD           /* port data direction register */
-#define LCD_RES          PD4            /* port pin used for /RESX (optional) */
+#define LCD_RES          PD0            /* port pin used for /RESX (optional) */
 #define LCD_CS           PD5            /* port pin used for /CSX (optional) */
-#define LCD_DC           PD3            /* port pin used for D/CX */
+#define LCD_DC           PD1            /* port pin used for D/CX */
 #define LCD_SCL          PD2            /* port pin used for SCL */
-#define LCD_SDA          PD1            /* port pin used for SDA */
+#define LCD_SDA          PD4            /* port pin used for SDA */
 /* display settings */
 #define LCD_DOTS_X       128            /* number of horizontal dots */
 #define LCD_DOTS_Y       160            /* number of vertical dots */
-//#define LCD_OFFSET_X     4               /* enable x offset of 2 or 4 dots */
-//#define LCD_OFFSET_Y     2               /* enable y offset of 1 or 2 dots */
-//#define LCD_FLIP_X                      /* enable horizontal flip */
-#define LCD_FLIP_Y                      /* enable vertical flip */
-#define LCD_ROTATE                      /* switch X and Y (rotate by 90°) */
+#define LCD_OFFSET_X     2               /* enable x offset of 2 or 4 dots */
+#define LCD_OFFSET_Y     1               /* enable y offset of 1 or 2 dots */
+#define LCD_FLIP_X                      /* enable horizontal flip */
+//#define LCD_FLIP_Y                      /* enable vertical flip */
+#define LCD_ROTATE                      /* switch X and Y (rotate by 90ï¿½) */
 //#define LCD_BGR                         /* reverse red and blue color channels */
-//#define LCD_LATE_ON                     /* turn on LCD after clearing it */
+#define LCD_LATE_ON                     /* turn on LCD after clearing it */
 /* font and symbols: horizontally aligned & flipped */
 //#define FONT_8x16_ALT_HF                /* 8x16 alternative font */
 #define FONT_10X16_HF                   /* 10x16 font */
@@ -730,7 +730,7 @@
 /*
  *  ST7920
  *  - SPI interface using bit-bang SPI
- *  - for a 180° rotated display (LCD_ROT180)
+ *  - for a 180ï¿½ rotated display (LCD_ROT180)
  *    - comment out "_H" font and symbols
  *    - uncomment "_HF" font and symbols
  */
@@ -755,7 +755,7 @@
 #define SYMBOLS_24X24_H                 /* 24x24 symbols */
 //#define SYMBOLS_24X24_ALT1_H            /* alternative 24x24 symbols #1 */
 //#define SYMBOLS_24X24_ALT2_H            /* alternative 24x24 symbols #2 */
-//#define LCD_ROT180                      /* rotate output by 180° */
+//#define LCD_ROT180                      /* rotate output by 180ï¿½ */
 /* font and symbols: horizonally aligned & flipped */
 //#define FONT_8X8_HF                     /* 8x8 font */
 //#define FONT_8X8_ISO8859_2_HF           /* 8x8 Central European font */
@@ -776,7 +776,7 @@
  *  ST7920
  *  - 4 bit parallel interface
  *  - if you change LCD_DB4/5/6/7 comment out LCD_DB_STD!
- *  - for a 180° rotated display (LCD_ROT180)
+ *  - for a 180ï¿½ rotated display (LCD_ROT180)
  *    - comment out "_H" font and symbol
  *    - uncomment "_HF" font and symbol
  */
@@ -805,7 +805,7 @@
 #define SYMBOLS_24X24_H                 /* 24x24 symbols */
 //#define SYMBOLS_24X24_ALT1_H            /* alternative 24x24 symbols #1 */
 //#define SYMBOLS_24X24_ALT2_H            /* alternative 24x24 symbols #2 */
-//#define LCD_ROT180                      /* rotate output by 180° */
+//#define LCD_ROT180                      /* rotate output by 180ï¿½ */
 /* font and symbols: horizonally aligned & flipped */
 //#define FONT_8X8_HF                     /* 8x8 font */
 //#define SYMBOLS_24X24_HF                /* 24x24 symbols */
@@ -892,7 +892,7 @@
 #define TP_ZENER         PC3       /* test pin for for Zener check (10:1 voltage divider) */
 #define TP_REF           PC4       /* test pin for 2.5V reference and relay */
 #define TP_BAT           PC5       /* test pin for battery (4:1 voltage divider) */
-#define TP_LOGIC         PC3       /* test pin for Logic Probe (4:1 voltage divider) */
+//#define TP_LOGIC         PC3       /* test pin for Logic Probe (4:1 voltage divider) */
 
 
 /*
@@ -946,43 +946,45 @@
  *  rotary encoder
  */
 
-#define ENCODER_PORT     PORTD     /* port data register */
-#define ENCODER_DDR      DDRD      /* port data direction register */
-#define ENCODER_PIN      PIND      /* port input pins register */
-#define ENCODER_A        PD3       /* rotary encoder A signal */
-#define ENCODER_B        PD2       /* rotary encoder B signal */
-
+#if 0
+#define ENCODER_PORT     PORTE     /* port data register */
+#define ENCODER_DDR      DDRE      /* port data direction register */
+#define ENCODER_PIN      PINE      /* port input pins register */
+#define ENCODER_A        PE1       /* rotary encoder A signal */
+#define ENCODER_B        PE6       /* rotary encoder B signal */
+#endif
 
 /*
  *  increase/decrease push buttons
  */
-
+#if 0
 #define KEY_PORT         PORTD     /* port data register */
 #define KEY_DDR          DDRD      /* port data direction register */
 #define KEY_PIN          PIND      /* port input pins register */
 #define KEY_INC          PD2       /* increase push button (low active) */
 #define KEY_DEC          PD3       /* decrease push button (low active) */
-
+#endif
 
 /*
  *  frequency counter
  *  - input must be pin PD4/T0
  */
-
+#if 0
 #define COUNTER_PORT     PORTD     /* port data register */
 #define COUNTER_DDR      DDRD      /* port data direction register */
 #define COUNTER_IN       PD4       /* signal input T0 */
-
+#endif
 
 /*
  *  ring tester
  *  - counter input must be pin PD4/T0 (uses COUNTER_IN)
  */
 
+#if 0
 #define RINGTESTER_PORT  PORTD     /* port data register */
 #define RINGTESTER_DDR   DDRD      /* port data direction register */
 #define RINGTESTER_OUT   PD5       /* pulse output */
-
+#endif
 
 
 /*
@@ -993,7 +995,7 @@
 #define IR_PORT          PORTD     /* port data register */
 #define IR_DDR           DDRD      /* port data direction register */
 #define IR_PIN           PIND      /* port input pins register */
-#define IR_DATA          PD5       /* data signal */
+#define IR_DATA          PD3       /* data signal */
 
 
 /*
@@ -1044,6 +1046,7 @@
  *    USART0: Rx PD0 and Tx PD1
  */
 
+#if 0
 /* for hardware RS232 */
 #define SERIAL_USART     0         /* use USART0 */
 /* for bit-bang RS232 */
@@ -1053,62 +1056,74 @@
 #define SERIAL_TX        PD1       /* pin for Tx (transmit) */
 #define SERIAL_RX        PD0       /* pin for Rx (receive) */
 #define SERIAL_PCINT     16        /* PCINT# for Rx pin */
-
+#endif
 
 /*
  *  OneWire
  *  - dedicated I/O pin
  */
 
+#if 0
 #define ONEWIRE_PORT     PORTD     /* port data register */
 #define ONEWIRE_DDR      DDRD      /* port data direction register */
 #define ONEWIRE_PIN      PIND      /* port input pins register */
 #define ONEWIRE_DQ       PD5       /* DQ (data line) */
+#endif
 
 
 /*
  *  buzzer
  */
 
+#if 0
 #define BUZZER_PORT      PORTD     /* port data register */
 #define BUZZER_DDR       DDRD      /* port data direction register */
 #define BUZZER_CTRL      PD5       /* control pin (low: off / high: on) */
+#endif
 
 
 /*
  *  MAX6675
  */
 
+#if 0
 #define MAX6675_PORT     PORTD     /* port data register */
 #define MAX6675_DDR      DDRD      /* port data direction register */
 #define MAX6675_CS       PD5       /* port pin used for /CS */
+#endif
 
 
 /*
  *  MAX31855
  */
 
+#if 0
 #define MAX31855_PORT    PORTD     /* port data register */
 #define MAX31855_DDR     DDRD      /* port data direction register */
 #define MAX31855_CS      PD5       /* port pin used for /CS */
+#endif
 
 
 /*
  *  boost converter for Zener check (dedicated I/O pin)
  */
 
+#if 0
 #define BOOST_PORT       PORTD     /* port data register */
 #define BOOST_DDR        DDRD      /* port data direction register */
 #define BOOST_CTRL       PD5       /* control pin */
+#endif
 
 
 /*
  *  flashlight / general purpose switched output
  */
 
+#if 0
 #define FLASHLIGHT_PORT  PORTD     /* port data register */
 #define FLASHLIGHT_DDR   DDRD      /* port data direction register */
 #define FLASHLIGHT_CTRL  PD5       /* control pin */
+#endif
 
 
 

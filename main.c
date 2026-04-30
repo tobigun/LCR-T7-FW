@@ -3,7 +3,7 @@
  *   main part
  *
  *   (c) 2012-2025 by Markus Reschke
- *   based on code from Markus Frejek and Karl-Heinz Kübbeler
+ *   based on code from Markus Frejek and Karl-Heinz Kï¿½bbeler
  *
  * ************************************************************************ */
 
@@ -273,7 +273,7 @@ void Show_ENormCodes(uint32_t Value, int8_t Scale, uint8_t ESeries, uint8_t Tole
    *  multiplier reference
    *  - R:   0 (10^0)   -> 1 Ohms
    *    C: -12 (10^-12) -> 1 pF
-   *    L:  -6 (10^-6)  -> 1 µH
+   *    L:  -6 (10^-6)  -> 1 ï¿½H
    *  - ref_scale as function argument?
    *    scale = scale - ref_scale
    */
@@ -1312,7 +1312,7 @@ void Show_BJT(void)
    *  B   - Collector pin
    *  C   - Emitter pin
    *  U_1 - U_BE (mV) (not implemented yet)
-   *  U_3 - I_C/I_E (µA)
+   *  U_3 - I_C/I_E (ï¿½A)
    *  F_1 - hFE
    *  F_2 - reverse hFE
    *  I_value/I_scale - I_CEO
@@ -1507,7 +1507,7 @@ void Show_BJT(void)
     /*
      *  V_BE is quite linear for a logarithmicly scaled I_b.
      *  So we may interpolate the V_f values of low and high test current
-     *  measurements for a virtual test current. Low test current is 10 µA
+     *  measurements for a virtual test current. Low test current is 10 ï¿½A
      *  and high test current is 7 mA. That's a logarithmic scale of
      *  3 decades.
      */
@@ -1545,7 +1545,7 @@ void Show_BJT(void)
        *  for a virtual test current of about 0.1 mA.
        */
 
-      V_BE = Diode->V_f2 + Slope;       /* based on V_f for 10 µA */
+      V_BE = Diode->V_f2 + Slope;       /* based on V_f for 10 ï¿½A */
     }
 
 
@@ -2001,7 +2001,7 @@ void Show_PUT(void)
    *  A   - Gate
    *  B   - Anode
    *  C   - Cathode
-   *  U_1 - V_f (mV)
+   *  U_1ï¿½- V_f (mV)
    *  U_2 - V_T (mV)
    *
    *  Mapping for Semi structure:
@@ -2522,6 +2522,7 @@ int main(void)
   #endif
 
   /* display module */
+  MilliSleep(1000);                     /* wait until power has stabilized before initializing LCD */
   LCD_BusSetup();                       /* set up display bus */
 
   #ifdef HW_TOUCH
